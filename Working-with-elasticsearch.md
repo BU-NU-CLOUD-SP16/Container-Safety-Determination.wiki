@@ -1,0 +1,21 @@
+# Elasticsearch
+`Host: 10.10.10.15`
+
+`Port: 9200`
+
+## Commands to interact with elasticsearch
+List all indexes: `$ curl '10.10.10.15:9200/_cat/indices?v'`
+
+Delete an index: `$ curl -X DELETE '10.10.10.15:9200/ubuntu:latest'`
+
+List all the content within an index:-
+
+    curl -XGET 'http://10.10.10.15:9200/ubuntu:latest/_search?scroll=1m&pretty=true' -d '
+    {
+        "query": {
+                "match_all" : {}
+        }
+    }
+    '
+
+[Elasticsearch query to list all records](http://stackoverflow.com/questions/8829468/elasticsearch-query-to-return-all-records)
