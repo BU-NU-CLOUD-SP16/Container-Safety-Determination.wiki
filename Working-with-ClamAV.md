@@ -35,5 +35,5 @@
     -r : Scan recursively
     -i : Display only infected files
     
-## Github repo for all manuals
+## Github repo for all manuals of ClamAV
 https://github.com/vrtadmin/clamav-faq
