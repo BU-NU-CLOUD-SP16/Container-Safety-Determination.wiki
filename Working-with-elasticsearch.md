@@ -1,7 +1,9 @@
 # Elasticsearch
-`Host: 10.10.10.15`
 
-`Port: 9200`
+## Setting up elasticsearch
+`ubuntu@xyz$ docker run -d -p 9200:9200 elasticsearch`
+
+In our examples, we assume that our elasticsearch is running with ip-address 10.10.10.15. Change it accordingly as per your ip-address.
 
 ## Commands to interact with elasticsearch
 List all indexes: `$ curl '10.10.10.15:9200/_cat/indices?v'`
