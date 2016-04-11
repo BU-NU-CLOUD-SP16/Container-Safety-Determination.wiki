@@ -30,10 +30,16 @@
     Time: 8.429 sec (0 m 8 s)
     bash$
 
+    Scanning a file:-
+    clamscan <filename> --no-summary
+    bash$ clamscan tmp/xyz --no-summary
+    tmp/xyz: Unix.Trojan.Agent-3XXXX FOUND
+
 ## Some important flags
 
     -r : Scan recursively
     -i : Display only infected files
+    --no-summary: Gives no summary for the scan
     
 ## Github repo for all manuals of ClamAV
 https://github.com/vrtadmin/clamav-faq
