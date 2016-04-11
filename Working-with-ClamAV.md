@@ -32,6 +32,7 @@
 
     Scanning a file:-
     clamscan <filename> --no-summary
+    
     bash$ clamscan tmp/xyz --no-summary
     tmp/xyz: Unix.Trojan.Agent-3XXXX FOUND
 
