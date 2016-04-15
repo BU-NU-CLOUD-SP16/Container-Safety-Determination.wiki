@@ -41,6 +41,9 @@ registry:
 
 * Start the registry by executing `docker-compose up`. To run in background, you can do `docker-compose up -d`
 
+## Script to do the above automatically
+[script to run docker-registry with endpoint configured on localhost](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/blob/master/registry/registry_localhost.sh)
+
 ## Run docker-registry over the network
 To run docker-registry on separate server and access it, you need to setup SSL/TLS for it.
 
