@@ -2,7 +2,7 @@
 `docker run -d -p 5000:5000 --name registry registry:2`
 
 ## Running docker-registry with endpoint configured
-* Create a config.yaml file and add this content. Put the endpoint-ip as your VM's ip-address (or where your endpoint will be running).
+* Create a config.yml file and add this content. Put the endpoint-ip as your VM's ip-address (or where your endpoint will be running).
 ```
 version: 0.1
 log:
