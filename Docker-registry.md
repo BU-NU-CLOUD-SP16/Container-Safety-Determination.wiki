@@ -1,7 +1,10 @@
 ## Running docker-registry on same host where code is running
 `docker run -d -p 5000:5000 --name registry registry:2`
 
-## Running docker-registry with endpoint configured
+## Script to configure and run docker-registry automatically
+[docker-registry with endpoint configured](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/blob/master/registry/registry_localhost.sh)
+
+## Manually configuring docker-registry with endpoint
 * Create a config.yml file and add this content. Put the endpoint-ip as your VM's ip-address (or where your endpoint will be running).
 ```
 version: 0.1
@@ -40,9 +43,6 @@ registry:
 ```
 
 * Start the registry by executing `docker-compose up`. To run in background, you can do `docker-compose up -d`
-
-## Script to do the above automatically
-[script to run docker-registry with endpoint configured on localhost](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/blob/master/registry/registry_localhost.sh)
 
 ## Run docker-registry over the network
 To run docker-registry on separate server and access it, you need to setup SSL/TLS for it.
