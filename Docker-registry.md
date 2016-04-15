@@ -57,3 +57,6 @@ Username: user1
 Password: 
 Email: test@test.com
 ```
+
+## Kill and remove docker-registry
+`docker stop registry && docker rm -v registry`
