@@ -1,3 +1,7 @@
+## Requirements
+* Docker [`wget -qO- https://get.docker.com/ | sh`]
+* Docker registry [`pip install docker-compose`]
+
 ## Running docker-registry on same host where code is running
 `docker run -d -p 5000:5000 --name registry registry:2`
 
