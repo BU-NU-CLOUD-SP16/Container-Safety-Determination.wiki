@@ -63,3 +63,6 @@ Email: test@test.com
 
 ## Kill and remove docker-registry
 `docker stop registry && docker rm -v registry`
+
+## Additional docker-registry configuration options
+https://github.com/docker/distribution/blob/master/docs/configuration.md
