@@ -34,3 +34,14 @@ We store the result of an image named "xyz:12" in an index named judgeresult:xyz
 
 ## Other links
 [Elasticsearch query to list all records](http://stackoverflow.com/questions/8829468/elasticsearch-query-to-return-all-records)
+
+## plugins for elasticsearch
+```
+bin/plugin install mobz/elasticsearch-head
+bin/plugin install royrusso/elasticsearch-HQ
+bin/plugin install lukas-vlcek/bigdesk
+```
+
+Check the plugins using these urls:-
+* http://host-ip:9200/_plugin/head/
+* http://host-ip:9200/_plugin/hq/
