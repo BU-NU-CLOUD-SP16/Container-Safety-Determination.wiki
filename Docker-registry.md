@@ -64,7 +64,11 @@ Username: user1
 Password: 
 Email: test@test.com
 ```
-
+## Listing all images in docker-registry
+```
+curl http://localhost:5000/v2/_catalog
+curl -k -u username:password https://registry-ip:5000/v2/_catalog
+```
 ## Kill and remove docker-registry
 `docker stop registry && docker rm -v registry`
 
