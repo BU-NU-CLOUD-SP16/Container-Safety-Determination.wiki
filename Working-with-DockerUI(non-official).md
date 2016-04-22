@@ -3,6 +3,10 @@
     flask-CORS: pip install -U flask-cors
 
 # How to start DockerUI:
+**start endpoint**
+**start elasticsearch API**
+**start DockerUI**
+    cd <dir_to_dockerui>/not-dockers-ui/
     npm install
     npm install -g grunt-cli
     # Make sure your Docker daemon is running
