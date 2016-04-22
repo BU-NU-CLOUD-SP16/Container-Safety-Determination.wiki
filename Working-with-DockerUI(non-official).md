@@ -4,8 +4,11 @@
 
 # How to start DockerUI:
 **start endpoint**
+
 **start elasticsearch API**
+
 **start DockerUI**
+
     cd <dir_to_dockerui>/not-dockers-ui/
     npm install
     npm install -g grunt-cli
