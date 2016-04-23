@@ -1,8 +1,8 @@
 # Container Safety Determination
-*Rahul Sharma*:  
-*Jeremy Mwenda*:  
-*Renqing Gao*:  
-*Kostas Papadopoulos*:  
+*Rahul Sharma*: **[https://www.linkedin.com/in/rahulsharmaait](https://www.linkedin.com/in/rahulsharmaait)**  
+*Jeremy Mwenda*: **[https://www.linkedin.com/in/jeremy-mwenda-7868a12a](https://www.linkedin.com/in/jeremy-mwenda-7868a12a)**  
+*Renqing Gao*: **[https://www.linkedin.com/in/gladiusgao/en](https://www.linkedin.com/in/gladiusgao/en)**  
+*Kostas Papadopoulos*: **[www.linkedin.com/in/kwstaspapadopoulos](www.linkedin.com/in/kwstaspapadopoulos)**  
   
 **Mentored by**: *Sastry S. Dury  (IBM Research)*
    
