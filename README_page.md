@@ -6,9 +6,6 @@
   
 **Mentored by**: *Sastry S. Dury  (IBM Research)*
    
-  
-  
-
 Container-Safety-Determination(CSD) provides a scalable tool aimed to help classify the safety of the code that runs in containers. CSD scans an image and compares all its files with a reference database of known malicious and non-malicious binaries in order to determine the safety-state of the container. 
 
 ---------
