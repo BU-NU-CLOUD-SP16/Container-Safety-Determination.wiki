@@ -1,8 +1,10 @@
 # Container Safety Determination
-**Rahul Sharma**:  
-**Jeremy Mwenda**:  
-**Renqing Gao**:  
-**Kostas Papadopoulos**:  
+*Rahul Sharma*:  
+*Jeremy Mwenda*:  
+*Renqing Gao*:  
+*Kostas Papadopoulos*:  
+  
+**Mentored by**: *Sastry S. Dury  (IBM Research)*
    
   
   
