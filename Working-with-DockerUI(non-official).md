@@ -19,6 +19,9 @@
 
     # Run dockerui on specified port XXXX
     docker run -d -p XXXX:9000 --privileged -v /var/run/docker.sock:/var/run/docker.sock dockerui
+    
+    In case of any errors related to '/usr/bin/env: node: No such file or directory', run this command:
+    sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 # API & Port used:
     Container scan API: host:9999/scan/<container_id>
