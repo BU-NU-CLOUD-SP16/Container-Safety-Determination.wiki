@@ -1,8 +1,11 @@
-## Detach from a container
+#### Detach from a container
 `CTRL-p CTRL-q`
 
-## Remove all containers which are not running/killed
+#### Remove all containers which are not running/killed
 `docker rm $(docker ps -aq)`
 
-## Modifying MTU for docker containers
+#### Modifying MTU for docker containers
 https://rahulait.wordpress.com/2016/02/28/modifying-default-mtu-for-docker-containers/
+
+#### Attach to a running container
+`docker exec -it <container-id> /bin/bash`
