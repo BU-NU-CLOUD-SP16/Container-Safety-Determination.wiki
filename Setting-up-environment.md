@@ -1,19 +1,16 @@
-## Running docker-registry with TLS enabled
+## Clone the repository
 ```
-# Clone the project
-git clone https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification.git ccc
-
-# Change to registry directory
-cd ccc/registry
-
-# Modify config.yml and change url to current machine's ip-address
-vi config.yml
-
-# Install docker-registry
-# NOTE: when prompted, provide username and password that you want to use to login to docker-registry.
-sudo /bin/bash install_registry.sh <local-ip> 5000
-
-# Login to docker registry
+sudo su
+git clone https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification.git /opt/csd
+cd /opt/csd
+git checkout containers
+```
+## Running docker-registry
+```
+cd /opt/csd/registry
+vi config.yaml   <---- Set the endpoint to local-ip
+/bin/bash install_registry.sh <local-ip> 5000
+# Provide some username and password when asked for to set.
 docker login <local-ip>:5000
 ```
 ## Setting up elasticsearch
@@ -22,20 +19,28 @@ docker run -d -p 9200:9200 rahulait/elasticsearch_head_hq
 ```
 ## Running the code in a container
 ```
-# change to build directory
-cd ccc/build
+cd /opt/csd
+cp /opt/csd/endpoint/settings_template.ini /opt/csd/endpoint/settings.ini
+vi /opt/csd/endpoint/settings.ini  <----- set registry username and password
+vi /opt/csd/scripts/esCfg.py       <----- set ip-address of elasticsearch
 
-# build the image
-docker build -t containerscan .
+docker pull rahulait/container_safety_determination
 
-# Once its done, you will have a new image named containerscan in your images
+docker run -it -p 9999:9999 -v /var/run/docker.sock:/var/run/docker.sock -v /etc/docker:/etc/docker -v /opt/csd:/opt/csd rahulait/container_safety_determination /bin/bash start_services.sh
+```
+## Committing first image with unknown files
+```
+docker run -it -v /home/ubuntu/tmp:/ttt ubuntu:14.04 /bin/bash
+root@836cf4283b27:/# cp /bin/ps /bin/netstat
+root@836cf4283b27:/# cp /bin/cat /bin/ps
 
-# Launch a container from it
-docker run -d -p 9999:9999 -v /var/run/docker.sock:/var/run/docker.sock -v /etc/docker:/etc/docker containerscan
+# PRESS CTRL-P CTRL-Q
+# Get the docker-id and commit it
 
-# Login to docker-registry from within the container
-docker exec -it <container-id> bash -c 'docker login --username=<username> --password=<password> --email=<email> <host>:5000'
-
-# Example:
-docker exec -it 00e5277e1df5 bash -c 'docker login --username=myproject --password=Pass123 --email=test@test.com 10.10.10.10:5000'
+docker commit 836cf4283b27 <local-ip>:5000/malicious
+docker push <local-ip>:5000/malicious
+```
+## See status on Elasticsearch
+```
+http://<local-ip>:9200/_plugin/head
 ```
