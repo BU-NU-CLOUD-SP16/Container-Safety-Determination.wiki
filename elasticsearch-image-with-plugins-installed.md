@@ -1,9 +1,9 @@
-## Using already built image
+#### Using already built image
 ```
 docker pull rahulait/elasticsearch_head_hq
 docker run -d -p 9200:9200 rahulait/elasticsearch_head_hq
 ```
-## Building from scratch
+#### Building from scratch
 * Start an elasticsearch docker container.
 ```
 $ docker run -d -p 9200:9200 elasticsearch
