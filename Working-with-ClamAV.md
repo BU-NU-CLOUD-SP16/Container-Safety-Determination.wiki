@@ -1,5 +1,9 @@
 ## Installation
-`bash$ sudo apt-get install clamav`
+```
+bash$ sudo apt-get install clamav
+
+On Centos: http://linux-audit.com/install-clamav-on-centos-7-using-freshclam/
+```
 
 ## Updating the database
 `bash$ sudo freshclam`
