@@ -28,4 +28,4 @@ $ docker commit 903609f8a52a elasticsearch_with_plugins
 
 Now, using this new image, you can launch containers which will have the plugin installed.
 
-[Working with Elasticsearch](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/wiki/Working-with-elasticsearch)
+[Working with Elasticsearch](https://github.com/BU-NU-CLOUD-SP16/Container-Safety-Determination/wiki/Working-with-elasticsearch)

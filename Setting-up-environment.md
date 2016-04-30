@@ -1,7 +1,7 @@
 #### Clone the repository
 ```
 bash$ sudo su
-bash# git clone https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification.git /opt/csd
+bash# git clone https://github.com/BU-NU-CLOUD-SP16/Container-Safety-Determination.git /opt/csd
 bash# cd /opt/csd
 csd# git checkout containers
 ```

@@ -6,7 +6,7 @@
 `docker run -d -p 5000:5000 --name registry registry:2`
 
 #### Script to configure and run docker-registry automatically
-[docker-registry with endpoint configured](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/blob/master/registry/registry_localhost.sh)
+[docker-registry with endpoint configured](https://github.com/BU-NU-CLOUD-SP16/Container-Safety-Determination/blob/master/registry/registry_localhost.sh)
 
 #### Manually configuring docker-registry with endpoint
 * Create a config.yml file and add this content. Put the endpoint-ip as your VM's ip-address (or where your endpoint will be running).
@@ -51,7 +51,7 @@ registry:
 #### Run docker-registry over the network
 To run docker-registry on separate server and access it, you need to setup SSL/TLS for it.
 
-Use [this](https://github.com/BU-NU-CLOUD-SP16/Container-Code-Classification/blob/master/registry/install_registry.sh) script to setup docker registry using SSL for you.
+Use [this](https://github.com/BU-NU-CLOUD-SP16/Container-Safety-Determination/blob/master/registry/install_registry.sh) script to setup docker registry using SSL for you.
 
 Next, you need to place the ca.crt at `/etc/docker/certs.d/<registry-ip>:<registry-port>/ca.crt`.
 
